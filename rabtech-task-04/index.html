@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive analytics dashboard demonstrating mobile-first CSS architecture.">
+  <title>NovaBoard — Responsive Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="NovaBoard home">
+        <span class="brand-mark">N</span><span class="brand-name">nova<span>board</span></span>
+      </a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="nav-list">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">▦</span> Overview</a>
+        <a class="nav-link" href="#analytics"><span class="nav-icon">◫</span> Analytics</a>
+        <a class="nav-link" href="#projects"><span class="nav-icon">▤</span> Projects <span class="nav-count">4</span></a>
+        <a class="nav-link" href="#team"><span class="nav-icon">♧</span> Team</a>
+      </nav>
+      <p class="nav-label nav-label-lower">PREFERENCES</p>
+      <nav class="nav-list">
+        <a class="nav-link" href="#settings"><span class="nav-icon">⚙</span> Settings</a>
+        <a class="nav-link" href="#help"><span class="nav-icon">?</span> Help center</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <span class="upgrade-spark">✦</span>
+          <strong>Make more progress</strong>
+          <p>Unlock more insights with your workspace.</p>
+          <a href="#plans">Explore plans <span>→</span></a>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">BD</div>
+          <div><strong>B. Dhanasekaran</strong><small>Student workspace</small></div>
+          <span class="more">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area" id="overview">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+          <div><p class="eyebrow">MONDAY, DECEMBER 14, 2026</p><h1>Good evening, Dhanasekaran <span class="wave">✦</span></h1></div>
+        </div>
+        <div class="topbar-actions">
+          <label class="search-box"><span>⌕</span><input type="search" placeholder="Search anything..." aria-label="Search dashboard"></label>
+          <button class="icon-button theme-toggle" id="themeToggle" aria-label="Switch colour theme">◐</button>
+          <button class="notification-button" aria-label="Notifications">♧<i></i></button>
+          <div class="avatar avatar-top">BD</div>
+        </div>
+      </header>
+
+      <section class="welcome-row">
+        <div><p class="eyebrow">YOUR WORKSPACE AT A GLANCE</p><h2>Dashboard overview</h2><p class="muted">Here’s what’s happening with your projects today.</p></div>
+        <button class="primary-button" id="newProject">＋ <span>New project</span></button>
+      </section>
+
+      <section class="stats-grid" aria-label="Workspace statistics">
+        <article class="stat-card glass-card"><div class="stat-top"><span class="stat-icon violet">▤</span><span class="trend positive">↗ 12.8%</span></div><p class="stat-label">Total projects</p><div class="stat-value">24</div><p class="stat-foot">Compared with last month</p><div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        <article class="stat-card glass-card"><div class="stat-top"><span class="stat-icon blue">✓</span><span class="trend positive">↗ 8.4%</span></div><p class="stat-label">Tasks completed</p><div class="stat-value">186</div><p class="stat-foot">Compared with last month</p><div class="progress-track"><span style="width:72%"></span></div><small class="progress-caption">72% of monthly goal</small></article>
+        <article class="stat-card glass-card"><div class="stat-top"><span class="stat-icon orange">◷</span><span class="trend positive">↗ 4.2%</span></div><p class="stat-label">Hours focused</p><div class="stat-value">38.5<span class="value-unit">h</span></div><p class="stat-foot">Across all active projects</p><div class="sparkline" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></article>
+        <article class="stat-card glass-card"><div class="stat-top"><span class="stat-icon green">♧</span><span class="trend neutral">— 0.0%</span></div><p class="stat-label">Team members</p><div class="stat-value">08</div><p class="stat-foot">People in your workspace</p><div class="avatar-stack"><i>AK</i><i>SR</i><i>MJ</i><i>+5</i></div></article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel glass-card activity-panel" id="analytics">
+          <div class="panel-heading"><div><h3>Activity overview</h3><p class="muted">Your productivity over the last 7 days</p></div><button class="select-button">This week⌄</button></div>
+          <div class="chart-legend"><span><i class="legend-dot primary-dot"></i> Completed</span><span><i class="legend-dot secondary-dot"></i> Created</span></div>
+          <div class="chart" role="img" aria-label="Bar chart showing activity from Monday to Sunday">
+            <div class="y-labels"><span>80</span><span>60</span><span>40</span><span>20</span><span>0</span></div>
+            <div class="chart-area"><div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="bar-group"><div class="bar-pair"><i style="height:48%"></i><i style="height:28%"></i></div><small>Mon</small></div>
+              <div class="bar-group"><div class="bar-pair"><i style="height:68%"></i><i style="height:42%"></i></div><small>Tue</small></div>
+              <div class="bar-group"><div class="bar-pair"><i style="height:55%"></i><i style="height:35%"></i></div><small>Wed</small></div>
+              <div class="bar-group"><div class="bar-pair"><i style="height:84%"></i><i style="height:50%"></i></div><small>Thu</small></div>
+              <div class="bar-group"><div class="bar-pair"><i style="height:65%"></i><i style="height:40%"></i></div><small>Fri</small></div>
+              <div class="bar-group"><div class="bar-pair"><i style="height:92%"></i><i style="height:58%"></i></div><small>Sat</small></div>
+              <div class="bar-group"><div class="bar-pair"><i style="height:74%"></i><i style="height:45%"></i></div><small>Sun</small></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel glass-card goal-panel">
+          <div class="panel-heading"><div><h3>Weekly goal</h3><p class="muted">Keep up the momentum</p></div><button class="dots-button" aria-label="More goal options">•••</button></div>
+          <div class="goal-ring"><div class="ring-inner"><strong>76%</strong><small>Completed</small></div></div>
+          <p class="goal-caption">You’re doing great!</p><p class="muted goal-sub">You’ve completed 19 of 25 tasks this week.</p>
+          <div class="goal-meta"><span>Weekly target</span><strong>19 / 25</strong></div><div class="progress-track goal-track"><span style="width:76%"></span></div>
+        </article>
+      </section>
+
+      <section class="panel glass-card projects-panel" id="projects">
+        <div class="panel-heading"><div><h3>Recent projects</h3><p class="muted">Keep track of your latest work</p></div><a class="view-all" href="#all-projects">View all projects →</a></div>
+        <div class="project-list">
+          <div class="project-row"><div class="project-symbol purple-symbol">✳</div><div class="project-info"><strong>Portfolio website</strong><small>Updated 2 hours ago</small></div><div class="project-progress"><div class="progress-track"><span style="width:85%"></span></div><small>85%</small></div><span class="status status-progress">In progress</span><button class="dots-button" aria-label="Portfolio options">•••</button></div>
+          <div class="project-row"><div class="project-symbol blue-symbol">▦</div><div class="project-info"><strong>Dashboard UI design</strong><small>Updated yesterday</small></div><div class="project-progress"><div class="progress-track"><span style="width:60%"></span></div><small>60%</small></div><span class="status status-review">In review</span><button class="dots-button" aria-label="Dashboard options">•••</button></div>
+          <div class="project-row"><div class="project-symbol orange-symbol">⌘</div><div class="project-info"><strong>Weather application</strong><small>Updated 3 days ago</small></div><div class="project-progress"><div class="progress-track"><span style="width:100%"></span></div><small>100%</small></div><span class="status status-done">Completed</span><button class="dots-button" aria-label="Weather app options">•••</button></div>
+        </div>
+      </section>
+      <footer class="footer"><span>© 2026 NovaBoard Workspace</span><span>Designed with care · Responsive at every size</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
